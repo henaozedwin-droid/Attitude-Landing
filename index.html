@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Attitude Training House | Listos para lo real</title>
+  <meta name="description" content="Attitude Training House: entrenamiento funcional, yoga, masoterapia, running, trail, trekking y alta montaña en Alto de Las Palmas, Indiana Mall." />
+  <meta name="theme-color" content="#11110e" />
+  <meta property="og:title" content="Attitude Training House" />
+  <meta property="og:description" content="Entrenar con criterio. Moverse con sentido. Prepararse para lo real." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/logos/logo-white-orange.jpg" />
+  <link rel="icon" href="assets/logos/logo-orange-white.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#inicio" aria-label="Ir al inicio de Attitude Training House">
+      <img src="assets/logos/logo-white-orange.jpg" alt="Attitude Training House" />
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="navMenu">Menú</button>
+    <nav class="nav-menu" id="navMenu" aria-label="Navegación principal">
+      <a href="#somos">Somos</a>
+      <a href="#ruta">Empieza aquí</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#metodo">Método</a>
+      <a href="#montana">Montaña</a>
+      <a href="#tienda">Tienda</a>
+      <a href="#contacto" class="nav-contact">Contacto</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio" data-hero>
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/placeholders/hero-texture.svg" alt="" />
+      </div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy reveal">
+          <p class="eyebrow" data-content="hero.eyebrow">Casa de entrenamiento, bienestar y montaña</p>
+          <h1 data-content="hero.title">Entrenar con criterio. Moverse con sentido. Prepararse para lo real.</h1>
+          <p class="hero-text" data-content="hero.text">En Attitude acompañamos procesos reales para personas que quieren sentirse más capaces: entrenar mejor, correr con criterio, recuperarse, respirar, caminar montaña y llegar a sus retos con más herramientas.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#ruta" data-content="hero.primaryButton">Quiero encontrar mi ruta</a>
+            <a class="button button-light" data-whatsapp="Hola, quiero conocer Attitude Training House y encontrar el servicio que más se ajusta a mí." href="#">Hablar por WhatsApp</a>
+          </div>
+        </div>
+        <aside class="hero-panel reveal delay-1" aria-label="Resumen de Attitude">
+          <img class="panel-logo" src="assets/logos/logo-orange-white.jpg" alt="Attitude Training House" />
+          <p class="panel-kicker">Alto de Las Palmas · Indiana Mall</p>
+          <ul class="panel-list" id="heroPills"></ul>
+          <p class="panel-note">Grupos reducidos, acompañamiento cercano y criterio técnico para procesos de vida, deporte y montaña.</p>
+        </aside>
+      </div>
+      <div class="hero-bottom-bar" aria-label="Servicios principales">
+        <div class="ticker" id="serviceTicker"></div>
+      </div>
+    </section>
+
+    <section class="section intro" id="somos">
+      <div class="container intro-grid">
+        <div class="section-marker reveal">01 / Somos</div>
+        <div class="intro-main reveal delay-1">
+          <h2>Una casa para entrenar sin máscaras.</h2>
+          <p>No llegamos a mover cuerpos por moverlos. Llegamos a leer personas, a entender momentos, a corregir con respeto, a adaptar cuando hace falta y a acompañar procesos que no caben en una fórmula.</p>
+          <p>Attitude es entrenamiento funcional, yoga, masoterapia, running, trail, trekking y alta montaña. Pero sobre todo es una forma de trabajar: cercana, profesional, honesta y sin ínfulas.</p>
+        </div>
+        <div class="intro-card reveal delay-2">
+          <span class="card-number">13+</span>
+          <p>Años construyendo comunidad, movimiento y montaña desde el Alto de Las Palmas.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section editorial" id="experiencia">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow dark">La experiencia</p>
+          <h2>Lo que queremos que pase cuando alguien entra a Attitude.</h2>
+          <p>Inspirado en páginas limpias y elegantes: pocas promesas, buena navegación, imágenes grandes, mensajes claros y una sensación de cuidado desde el primer scroll.</p>
+        </div>
+        <div class="experience-grid" id="experienceGrid"></div>
+      </div>
+    </section>
+
+    <section class="section route" id="ruta">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow dark">Empieza aquí</p>
+          <h2>¿Qué necesitas resolver hoy?</h2>
+          <p>La landing no obliga a entender todos los servicios. Primero escucha la necesidad y después propone una ruta.</p>
+        </div>
+        <div class="route-grid" id="routeGrid"></div>
+      </div>
+    </section>
+
+    <section class="section services" id="servicios">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow dark">Servicios</p>
+          <h2>Movimiento, cuidado y preparación con intención.</h2>
+          <p>Cada servicio tiene su propio lenguaje, pero todos comparten la misma base: criterio, cercanía, adaptación y seguimiento.</p>
+        </div>
+        <div class="service-grid" id="serviceGrid"></div>
+      </div>
+    </section>
+
+    <section class="section method dark-section" id="metodo">
+      <div class="container method-layout">
+        <div class="method-copy reveal">
+          <p class="eyebrow">Método Attitude</p>
+          <h2>No improvisamos el proceso.</h2>
+          <p>Antes de exigir, observamos. Antes de subir cargas, entendemos. Antes de llevarte a un reto, construimos herramientas.</p>
+          <a class="button button-primary" data-whatsapp="Hola, quiero que me orienten sobre el método Attitude y qué servicio podría servirme." href="#">Quiero orientación</a>
+        </div>
+        <div class="method-steps" id="methodSteps"></div>
+      </div>
+    </section>
+
+    <section class="section mountain" id="montana">
+      <div class="mountain-image" aria-hidden="true"></div>
+      <div class="container mountain-layout">
+        <div class="mountain-card reveal">
+          <p class="eyebrow">Trekking · Trail · Alta montaña</p>
+          <h2>Ninguna montaña se improvisa.</h2>
+          <p>La montaña se prepara desde antes: con fuerza, respiración, equipo, cabeza, lectura del terreno y una ruta física posible.</p>
+          <div class="mountain-actions">
+            <a class="button button-primary" href="#agenda">Ver actividades</a>
+            <a class="button button-outline" data-whatsapp="Hola, quiero información sobre trekking y alta montaña con Attitude." href="#">Preguntar por montaña</a>
+          </div>
+        </div>
+        <div class="mountain-points reveal delay-1" id="mountainPoints"></div>
+      </div>
+    </section>
+
+    <section class="section principles" id="principios">
+      <div class="container principles-layout">
+        <div class="section-marker reveal">Principios</div>
+        <div>
+          <h2 class="reveal">Lo que se nota cuando el proceso está bien llevado.</h2>
+          <div class="principles-grid" id="principlesGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shop" id="tienda">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow dark">Tienda Attitude</p>
+          <h2>Productos, servicios y experiencias para seguir el proceso.</h2>
+          <p>Por ahora queda lista para vender por WhatsApp. Cuando tengan links de pago, solo se pegan en el archivo editable.</p>
+        </div>
+        <div class="shop-grid" id="shopGrid"></div>
+      </div>
+    </section>
+
+    <section class="section agenda dark-section" id="agenda">
+      <div class="container agenda-layout">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Agenda editable</p>
+          <h2>Lo que viene.</h2>
+          <p>Usen este espacio para publicar caminatas, talleres, salidas, lanzamientos, expediciones, lives o actividades especiales.</p>
+        </div>
+        <div class="agenda-list" id="agendaList"></div>
+      </div>
+    </section>
+
+    <section class="section journal" id="bitacora">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow dark">Bitácora</p>
+          <h2>Información real para moverte, entrenar y prepararte mejor.</h2>
+          <p>Artículos cortos, videos, guías o enlaces de valor. Un lugar para enseñar sin ruido.</p>
+        </div>
+        <div class="journal-grid" id="journalGrid"></div>
+      </div>
+    </section>
+
+    <section class="section gallery" id="galeria">
+      <div class="container gallery-layout">
+        <div class="gallery-copy reveal">
+          <p class="eyebrow dark">Galería</p>
+          <h2>Fotos y videos propios.</h2>
+          <p>La landing está pensada para que cambien material con frecuencia: clases, montaña, carreras, yoga, masoterapia, equipo y comunidad.</p>
+          <a class="button button-dark" href="editor.html">Abrir editor</a>
+        </div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="container faq-layout">
+        <div class="section-marker reveal">Preguntas</div>
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+
+    <section class="contact dark-section" id="contacto">
+      <div class="container contact-layout">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">Contacto</p>
+          <h2>Cuéntanos qué estás buscando y armamos una ruta posible.</h2>
+          <p>No tienes que llegar con todo claro. Escríbenos si quieres empezar, retomar, prepararte para correr, caminar montaña, recuperarte o simplemente moverte mejor.</p>
+        </div>
+        <div class="contact-card reveal delay-1">
+          <a class="button button-primary button-wide" data-whatsapp="Hola, quiero información sobre Attitude Training House." href="#">Escribir por WhatsApp</a>
+          <a class="button button-outline button-wide" data-instagram href="https://www.instagram.com/attitudetraininghouse/" target="_blank" rel="noreferrer">Ver Instagram</a>
+          <div class="contact-lines">
+            <p><strong>Ubicación:</strong> Alto de Las Palmas · Indiana Mall</p>
+            <p><strong>WhatsApp:</strong> 301 218 0533</p>
+            <p><strong>Instagram:</strong> @attitudetraininghouse</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-layout">
+      <img src="assets/logos/logo-orange-white.jpg" alt="Attitude Training House" />
+      <p>Movimiento real para vidas reales.</p>
+      <a href="#top">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <a class="floating-whatsapp" data-whatsapp="Hola, quiero información sobre Attitude Training House." href="#" aria-label="Escribir a Attitude por WhatsApp">WhatsApp</a>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

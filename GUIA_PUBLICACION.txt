@@ -1,0 +1,25 @@
+GUIA RAPIDA PARA VER Y PUBLICAR LA LANDING
+
+1. PARA VERLA EN TU COMPUTADOR
+- Descomprime el ZIP.
+- Abre index.html con doble clic.
+
+2. PARA PROBARLA EN INTERNET SIN GITHUB
+- Entra a Netlify Drop.
+- Arrastra la carpeta completa descomprimida.
+- Netlify genera un link temporal.
+
+3. PARA PUBLICARLA EN GITHUB PAGES
+- Crea una cuenta en github.com.
+- Crea un repositorio público.
+- Sube todos los archivos y carpetas, no el ZIP.
+- Verifica que index.html quede en la raíz.
+- Ve a Settings > Pages.
+- Source: Deploy from a branch.
+- Branch: main / root.
+- Guarda y espera el enlace.
+
+4. PARA ACTUALIZAR
+- Edita content.js o reemplaza fotos en assets/media.
+- Sube los archivos actualizados.
+- GitHub publica automáticamente los cambios.

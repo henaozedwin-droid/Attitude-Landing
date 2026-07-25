@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Editor básico | Attitude Landing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--orange:#ff4900;--black:#11110e;--cream:#fff4ec;--warm:#f6efe8;--muted:#736b62;--line:rgba(17,17,14,.14)}
+    *{box-sizing:border-box}body{margin:0;font-family:Montserrat,system-ui,sans-serif;background:var(--warm);color:var(--black);line-height:1.55}.wrap{width:min(980px,calc(100% - 32px));margin:0 auto;padding:40px 0 80px}.top{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-bottom:24px}.logo{width:220px;border-radius:22px}h1{font-family:"Bebas Neue",sans-serif;font-size:clamp(3rem,8vw,6rem);line-height:.92;margin:0;text-transform:uppercase}.card{background:var(--cream);border:1px solid var(--line);border-radius:28px;padding:24px;margin-top:20px}p{color:var(--muted)}textarea{width:100%;min-height:620px;border:1px solid var(--line);border-radius:18px;padding:16px;background:#fffaf6;color:var(--black);font:14px/1.45 ui-monospace,SFMono-Regular,Consolas,monospace}button,a.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;padding:14px 18px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;cursor:pointer;text-decoration:none}.primary{background:var(--orange);color:var(--cream)}.dark{background:var(--black);color:var(--cream)}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.notice{border-left:6px solid var(--orange);padding-left:16px}.ok{color:#17663a;font-weight:800}.error{color:#9a1f0f;font-weight:800}@media(max-width:640px){.top{align-items:flex-start;flex-direction:column}.logo{width:180px}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="top">
+      <img class="logo" src="assets/logos/logo-orange-white.jpg" alt="Attitude Training House">
+      <a class="btn dark" href="index.html">Ver landing</a>
+    </div>
+    <h1>Editor básico</h1>
+    <div class="card notice">
+      <p><strong>Cómo funciona:</strong> edita el contenido en formato JSON, descarga el nuevo archivo <code>content.js</code> y reemplázalo en la carpeta del sitio. El navegador no puede guardar directamente sobre tus archivos por seguridad.</p>
+      <p>Para fotos o videos: sube los archivos a <code>assets/media/</code> y cambia las rutas en el contenido, por ejemplo <code>assets/media/funcional.jpg</code>.</p>
+    </div>
+    <div class="card">
+      <textarea id="jsonEditor" spellcheck="false"></textarea>
+      <div class="actions">
+        <button class="primary" id="downloadBtn" type="button">Descargar content.js</button>
+        <button class="dark" id="formatBtn" type="button">Ordenar formato</button>
+      </div>
+      <p id="status" aria-live="polite"></p>
+    </div>
+  </main>
+  <script src="content.js"></script>
+  <script>
+    const editor = document.getElementById('jsonEditor');
+    const status = document.getElementById('status');
+    editor.value = JSON.stringify(ATTITUDE_CONTENT, null, 2);
+    function parse() { return JSON.parse(editor.value); }
+    document.getElementById('formatBtn').addEventListener('click', () => {
+      try { editor.value = JSON.stringify(parse(), null, 2); status.innerHTML = '<span class="ok">Formato organizado.</span>'; }
+      catch (err) { status.innerHTML = '<span class="error">Hay un error en el JSON: ' + err.message + '</span>'; }
+    });
+    document.getElementById('downloadBtn').addEventListener('click', () => {
+      try {
+        const data = parse();
+        const text = 'const ATTITUDE_CONTENT = ' + JSON.stringify(data, null, 2) + ';\n';
+        const blob = new Blob([text], { type: 'text/javascript' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url; a.download = 'content.js'; a.click();
+        URL.revokeObjectURL(url);
+        status.innerHTML = '<span class="ok">Archivo descargado. Reemplaza content.js en tu carpeta.</span>';
+      } catch (err) {
+        status.innerHTML = '<span class="error">No se pudo descargar porque hay un error en el JSON: ' + err.message + '</span>';
+      }
+    });
+  </script>
+</body>
+</html>
